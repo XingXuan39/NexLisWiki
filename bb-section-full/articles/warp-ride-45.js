@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-45",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/cd1d05d50dc65fcf.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Golurk"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/golurk/"}]}]}]}});

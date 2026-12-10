@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-119",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/e7313ae6fc0a2f5e.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Volcarona"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/volcarona/"}]}]}]}});

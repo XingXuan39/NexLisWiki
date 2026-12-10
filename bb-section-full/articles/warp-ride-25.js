@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-25",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/ac6c8312ec4f4ca1.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Copperajah"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/copperajah/"}]}]}]}});

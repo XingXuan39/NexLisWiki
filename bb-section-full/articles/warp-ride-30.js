@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-30",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/82322fdbb559efe5.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Dragalge"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/dragalge/"}]}]}]}});

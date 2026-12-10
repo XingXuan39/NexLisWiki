@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-89",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/fc97fb63e2d7ea00.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Relicanth"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/relicanth/"}]}]}]}});

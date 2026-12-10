@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-107",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/753c55b99f68283c.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Torkoal"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/torkoal/"}]}]}]}});

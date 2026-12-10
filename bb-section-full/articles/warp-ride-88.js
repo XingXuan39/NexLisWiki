@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-88",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/abab6bd62d979270.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Pyukumuku"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/pyukumuku/"}]}]}]}});

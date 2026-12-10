@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-18",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/bba2a4496dd208f1.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Carbink"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/carbink/"}]}]}]}});

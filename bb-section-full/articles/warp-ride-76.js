@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-76",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/e7da3db632c20244.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Minior"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/minior/"}]}]}]}});

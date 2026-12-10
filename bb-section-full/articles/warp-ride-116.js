@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-116",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/b96e7833e0ddba28.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Victreebel"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/victreebel/"}]}]}]}});

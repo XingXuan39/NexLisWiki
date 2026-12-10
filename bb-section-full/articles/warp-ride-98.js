@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-98",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/82208f75b253f95e.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Seviper"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/seviper/"}]}]}]}});

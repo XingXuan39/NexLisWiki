@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-103",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/e273c57593f68c8d.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Solrock"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/solrock/"}]}]}]}});

@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-95",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/101390d3f0792dbd.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Sawsbuck"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/sawsbuck/"}]}]}]}});

@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-48",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/9fa8cf354fead568.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Heatmor"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/heatmor/"}]}]}]}});

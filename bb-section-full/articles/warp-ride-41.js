@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-41",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/ef5936ec182c22cf.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Gigalith"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/gigalith/"}]}]}]}});

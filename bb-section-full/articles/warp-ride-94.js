@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-94",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/132613f1c37937f1.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Sandslash"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/sandslash/"}]}]}]}});

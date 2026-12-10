@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-52",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/15484dcae7189b8d.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Houndoom"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/houndoom/"}]}]}]}});

@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-112",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/f7aa4cb15a340389.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Turtonator"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/turtonator/"}]}]}]}});

@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-61",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/da3b3eb4a102d300.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Kommo-o"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/kommo-o/"}]}]}]}});

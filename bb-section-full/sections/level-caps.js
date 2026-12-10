@@ -1,0 +1,1 @@
+window.bbFullPut("sections/level-caps",[{"article":"articles/level-caps-127"}]);

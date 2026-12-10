@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-35",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/e0203636db71f338.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Flygon"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/flygon/"}]}]}]}});

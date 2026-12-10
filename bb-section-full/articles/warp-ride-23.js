@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-23",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/75e076573d4e1cdd.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Cofagrigus"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/cofagrigus/"}]}]}]}});

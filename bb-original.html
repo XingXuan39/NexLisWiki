@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; img-src 'self' data: https://magickappy.github.io; script-src 'strict-dynamic' 'sha256-j8xBS+l2YJYurudQ1kNO2vpxudiqV4+7wrqIj5bM3zw=' 'sha256-y8K4dL0hYwYDFbGkh4D2AmxyCidG5H8PQ2Q0KGmTCJk=' 'sha256-5MMvqDdQwgdHbxLY1qrwqqbuBytArsmKlPLuBVyNDC8=' 'sha256-qmFAdsAZqhxTf8iNn57lITEwpdZ9QGobps4ohqXMUR0='; script-src-attr 'none'; style-src 'unsafe-inline'; style-src-elem 'sha256-vSErQMw3nN1nvyGww0u16NhX25VI2TXLzqgPL1PBjR0=' 'sha256-ZRwaCcHvLxGePnDAFcQiOHhbvcMsEVI1Ys0GRBCfwcM=' 'sha256-w1JcILU9wytsj+YxXhy5ZgyEOprl0EuLYg6/U1peMVM=' 'sha256-JigxfBcKaBpE6YzyiKjk70KCrKYQ6/Uc3hm7M4gmrGM=' 'sha256-tJi9UEHO1ivYuEYH1D9pwT7A3IpeMyf1Msah0hthscs=' 'sha256-irQlOpz1+AeDciE+6y/vntualFDFG1tVNYvhvytndHM=' 'sha256-HPmI00BNq1RyEPJEJObt6Z5Ur+7NpYIFA6+UoNgaCU8=' 'sha256-KMLtfWLcwtBkt9Svr/FMNrhab35itiPA97S2F3iWylI='; style-src-attr 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无限黑2 · 宝可梦改版资料站</title>
+
+<meta name="theme-color" content="#193e34">
+
+
+
+
+
+
+
+
+
+
+
+<style>
+:root{   /* the patch page's palette (templates/patch-site): dark grey, blue for what is picked */
+ color-scheme:dark;
+ --bg:#15171c;--card:#1f232b;--ink:#e6e8ec;--muted:#9aa3b2;--line:#2e3440;--head:#262b35;--head-ink:#f2f4f7;
+ --bar:#15171c;--bar-ink:#e6e8ec;--soft:#262b34;--pic:#2a2f38;--accent:#5aa9ff;--fill:#2b6cd4;   /* --fill: what is picked, white text on it */
+ --common:#1f3d2c;--common-ink:#a8e6bf;--uncommon:#34391c;--uncommon-ink:#dbe5a0;
+ --rare:#45361a;--rare-ink:#f0d49a;--very-rare:#4a2422;--very-rare-ink:#f5bdb3;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);padding:20px 16px 40px;
+ font:16px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{display:flex;gap:20px;align-items:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;
+ padding:4px 4px 16px;margin:0 -4px}
+.route{flex:0 0 min(400px,calc(100vw - 32px));scroll-snap-align:start;background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.keyitem-list{flex:1 1 100%;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(360px,100%),1fr));gap:20px;align-content:start;grid-auto-flow:row dense}
+.keyitem-list .kitable{grid-column:1/-1}
+.levelcaps{grid-column:1/-1;max-width:640px}
+.keyitems.levelcaps li{display:grid;grid-template-columns:150px 112px 1fr;align-items:center;gap:12px;text-align:left}
+.keyitems.levelcaps .lcstage{color:var(--ink);font-weight:700;font-size:14px}
+.keyitems.levelcaps li b{white-space:nowrap;font-size:15px;font-weight:800;padding:2px 10px;border-radius:999px;background:var(--common);color:var(--common-ink);justify-self:start}
+.keyitems.levelcaps li b.nocap{background:var(--soft);color:var(--muted)}
+.keyitems.levelcaps .lcuntil{color:var(--muted);font-size:14px}
+.keyitems{background:var(--card);border-radius:16px;padding:14px 18px;border:1px solid var(--line)}
+.keyitems h2{margin:0 0 8px;font-size:18px;font-weight:800}
+.keyitems ul{list-style:none;margin:0;padding:0}
+.keyitems li{display:flex;flex-direction:column;padding:7px 0;border-top:1px solid rgb(127 127 127/.18)}
+.keyitems li:first-child{border-top:0}
+.keyitems li span{color:var(--muted);font-size:14px;line-height:1.4}
+.keyitems li.pic img{float:right;width:160px;max-width:40%;height:auto;aspect-ratio:4/3;object-fit:cover;margin:0 0 4px 12px;border-radius:8px;image-rendering:pixelated}
+.keyitems li.pic{display:block}
+.keyitems li.pic b,.keyitems li.pic span{display:block}
+.keyitems li.pic::after{content:"";display:block;clear:both}
+.kitable .kihead,.kitable .kirow{display:grid;grid-template-columns:44px minmax(0,1fr) 116px 156px;gap:14px;align-items:center}
+.kitable .kihead{padding:2px 0 8px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.kitable .kihead span:nth-child(3){text-align:center}
+.kitable .kirow{padding:10px 0;border-top:1px solid var(--line)}
+.kitable .kicon{width:44px;height:44px;border-radius:12px;background:var(--soft);display:flex;align-items:center;justify-content:center}
+.kitable .kicon img{max-width:40px;max-height:40px;object-fit:contain;image-rendering:pixelated}
+.kitable .kiwhere b{display:block;font-size:16px}
+.kitable .kiwhere span{display:block;color:var(--muted);font-size:14px;line-height:1.4;margin-top:2px}
+.kitable .kibadge{display:flex;flex-direction:column;align-items:center;gap:6px}
+.kitable .kibadge strong{font-size:13px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--common);color:var(--common-ink);white-space:nowrap}
+.kitable .pips{display:grid;grid-template-columns:repeat(8,8px);gap:3px}
+.kitable .pip{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.kitable .pip.on{background:var(--common-ink)}
+.kitable .kishot{width:156px;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center;border-radius:10px;image-rendering:pixelated;display:block}
+.kitable .kigroup{display:flex;align-items:baseline;gap:8px;margin:14px 0 2px;padding:6px 10px;border-radius:10px;background:var(--soft)}
+.kitable .kigroup b{font-size:14px;font-weight:800}
+.kitable .kigroup span{color:var(--muted);font-size:13px}
+.kitable .kigroup i{margin-left:auto;font-style:normal;font-size:12px;font-weight:700;color:var(--muted)}
+.kitable .kihead+.kigroup{margin-top:4px}
+.kitable .kigrid>.kirow:first-child{border-top:0}
+.kitable .kibadge.champion strong{background:var(--rare);color:var(--rare-ink)}
+.kitable.bygroup .kihead,.kitable.bygroup .kirow{grid-template-columns:44px minmax(0,1fr) 156px}   /* the headings give the badges */
+.kitable .kiset{grid-column:1/-1;padding:10px 0 12px;border-top:1px solid var(--line)}
+.kitable .kigrid>.kiset:first-child{border-top:0}
+.kitable .kiset p{margin:0 0 8px;color:var(--muted);font-size:14px;line-height:1.4}
+.kitable .kisetbadge{margin-left:8px;font-size:12px;font-weight:800;padding:2px 9px;border-radius:999px;background:var(--common);color:var(--common-ink);white-space:nowrap}
+.kitable .kisetbadge.champion{background:var(--rare);color:var(--rare-ink)}
+.kitable .kiset ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:6px 12px}
+.kitable .kiset li{flex-direction:row;align-items:center;gap:8px;padding:0;border-top:0;font-size:14px;font-weight:700}
+.kitable .kiset .kicon{width:34px;height:34px;border-radius:9px;flex:0 0 auto}
+.kitable .kiset .kicon img{max-width:30px;max-height:30px}
+.kitable .kiset.pic{display:grid;grid-template-columns:minmax(0,1fr) 156px;gap:12px;align-items:start}
+.kitable .kibadge.champion .pip{background:var(--rare-ink)}
+@media (min-width:1000px){.kitable .kihead{display:none}
+.kitable .kigrid{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
+.kitable .kigrid>.kirow:nth-child(-n+2){border-top:0}
+.kitable .kirow{grid-template-columns:44px minmax(0,1fr) 104px 112px;gap:12px}
+.kitable.bygroup .kirow{grid-template-columns:44px minmax(0,1fr) 112px}
+.kitable .kishot{width:112px}}
+@media (max-width:640px){.kitable .kihead{display:none}.kitable .kirow{grid-template-columns:44px minmax(0,1fr) 96px}.kitable.bygroup .kirow{grid-template-columns:44px minmax(0,1fr)}
+.kitable .kirow>.kishot,.kitable .kirow>span:last-child{grid-column:1/-1;width:100%;max-width:320px}
+.kitable .kiset.pic{grid-template-columns:1fr}.kitable .kiset.pic>.kishot{width:100%;max-width:320px}}
+.secrets{flex:1 1 100%;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:20px}
+.secret{background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.secret>img{display:block;width:100%;height:auto;image-rendering:pixelated;background:#000}   /* the card's screenshot, not its icon */
+.legend>img{aspect-ratio:1;object-fit:cover}  /* every screenshot cropped square, centred: cards line up */
+.legend h2{display:flex;align-items:center;gap:8px}
+.legend .licon{flex:0 0 64px;height:64px;display:flex;align-items:center;justify-content:center}   /* every card's title lines up */
+.legend .licon img{display:block;image-rendering:pixelated}
+.legend .llv{margin-left:auto;font-size:16px;font-weight:700;white-space:nowrap}
+.legend .llv small{color:var(--muted);font-weight:600;margin-right:2px}
+.legend .lneeds{margin:0 16px 6px;font-size:13px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.legend .lfacts{margin:0 16px 16px;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;line-height:1.4}
+.legend .lfacts dt{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;padding-top:2px;white-space:nowrap}
+.legend .lfacts dd{margin:0;color:var(--ink)}
+.lnote{grid-column:1/-1;margin:0;color:var(--muted);font-weight:600}
+.legends{grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:14px}  /* smaller cards than Secrets */
+.legends .secret h2{margin:10px 12px 2px;font-size:16px}
+.legends .lneeds{margin:0 12px 6px;font-size:11px}
+.legends .lfacts{margin:0 12px 12px;gap:4px 10px;font-size:14px}
+.legends .lfacts dt{font-size:11px}
+.secret h2{margin:12px 16px 4px;font-size:18px;font-weight:800}
+.secret p{margin:0 16px 16px;line-height:1.45;color:var(--ink)}
+.same{margin:0 4px;padding:10px 12px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);font-weight:600}
+.route header{background:var(--head);color:var(--head-ink);padding:14px 18px;display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.route header .vchip{border-color:rgb(255 255 255/.35);color:var(--head-ink);background:transparent}
+.route header .vchip[aria-pressed="true"]{background:var(--fill);color:#fff}
+li.seasonal .name::after{content:" 2";color:var(--muted)}
+.route h2{margin:0;font-size:26px;font-weight:800;letter-spacing:.01em}
+.methods{padding:6px 14px 14px}
+.season{margin:14px 4px 0;font-weight:800;font-size:15px}
+.method h3{display:flex;align-items:center;gap:8px;margin:16px 4px 8px;font-size:13px;font-weight:700;
+ letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+ol{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+ol>li{display:grid;grid-template-columns:58px 64px 1fr auto;align-items:center;border-top:1px solid var(--line)}
+ol>li:first-child{border-top:0}
+li.new-band{border-top:2px solid #4a5262}
+.odds{align-self:stretch;display:flex;align-items:center;justify-content:center;font-weight:800;
+ font-variant-numeric:tabular-nums;font-size:17px}
+.common .odds{background:var(--common);color:var(--common-ink)}
+.uncommon .odds{background:var(--uncommon);color:var(--uncommon-ink)}
+.rare .odds{background:var(--rare);color:var(--rare-ink)}
+.very-rare .odds{background:var(--very-rare);color:var(--very-rare-ink)}
+.icon{height:calc(62px + 8px);display:flex;align-items:center;justify-content:center}
+.icon img{image-rendering:pixelated}
+.name{font-weight:650;font-size:17px;padding-left:4px}
+.lv{padding:0 14px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lv small{font-size:11px;color:var(--muted);font-weight:700;margin-right:1px}
+.grotto ol>li{grid-template-columns:14px 64px 1fr auto}
+.items{margin:8px 4px 0;font-size:13px;color:var(--muted);font-weight:600}
+.items b{color:var(--ink);font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:4px}
+.topbar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+ margin:-20px -16px 16px;padding:12px 16px;background:var(--bar);color:var(--bar-ink);border-bottom:1px solid var(--line)}
+.topbar .hack{font-weight:800;font-size:18px;letter-spacing:.01em;margin-right:auto}
+.tabs{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);padding:4px;border-radius:12px;max-width:100%;overflow-x:auto;scrollbar-width:none}
+.tabs button{all:unset;cursor:pointer;padding:7px 14px;border-radius:9px;font-weight:700;font-size:14px;color:var(--bar-ink);opacity:.8;white-space:nowrap;flex:0 0 auto}
+.tabs button[aria-selected="true"]{background:var(--fill);color:#fff;opacity:1}
+.tabs button span{font-size:12px;opacity:.7;margin-left:6px}
+@media (max-width:1720px){.tabs button{padding:7px 10px}.tabs button span{display:none}}
+[hidden]{display:none!important}
+.filters{display:flex;flex-wrap:wrap;gap:8px 12px;margin:0 0 16px}
+.filters .starter-bar{flex-wrap:wrap}
+.filters .pchip{white-space:nowrap}
+.starter-bar{display:flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);padding:4px;border-radius:12px}
+.starter-bar span{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--bar-ink);opacity:.8;margin:0 6px}
+.schip{all:unset;cursor:pointer;display:flex;align-items:center;gap:2px;padding:0 12px 0 2px;border-radius:9px;
+ font-weight:700;font-size:14px;color:var(--bar-ink);opacity:.8}
+.schip[aria-pressed="true"]{background:var(--fill);color:#fff;opacity:1}
+.pchip{padding:6px 12px}
+.vlabel{font-size:10px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);align-self:center;margin-right:2px}
+.empty{color:var(--muted);font-weight:600;padding:24px 4px}
+#trainers,#venues{display:flex}
+.tnames{margin:4px 0 0;font-size:11px;font-weight:600;color:var(--muted);max-width:180px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:10px 10px 4px}
+.day{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:5px 2px;text-align:center}
+.day b{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.day span{font-size:12px;font-weight:800}
+.tierbar{display:flex;align-items:center;gap:4px;flex-wrap:wrap;margin:8px 10px}
+.tierbar span{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.sport{margin:14px 10px 2px;font-size:18px;font-weight:800;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.sport small{font-size:12px;font-weight:700;color:var(--muted)}
+.place{flex:0 0 min(600px,calc(100vw - 32px));scroll-snap-align:start;background:var(--card);border-radius:16px;
+ overflow:hidden;border:1px solid var(--line)}
+.place h2{margin:0;padding:14px 18px;background:var(--head);color:var(--head-ink);font-size:26px;font-weight:800}
+.trainer{margin:8px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.who{display:flex;align-items:center;gap:10px;padding:4px 10px;background:var(--soft);text-align:left}
+.who .pic{height:48px;width:48px;flex:0 0 48px;border-radius:8px;overflow:hidden}
+.who .pic img{max-width:48px;max-height:48px}
+.party-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px}
+.poke{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);text-align:left}
+.poke .top{display:flex;align-items:center;gap:8px;padding:4px 8px 4px 4px}
+.pic{display:flex;align-items:center;justify-content:center;background:var(--pic)}
+.poke .pic{height:64px;width:64px;flex:0 0 64px;border-radius:8px}
+.pic img{image-rendering:pixelated;max-width:64px;max-height:64px;height:auto;object-fit:contain}   /* big sprites fit the box whole */
+.info{min-width:0}
+.tclass{margin:0;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.tname{margin:0;font-size:16px;font-weight:800}
+.who .tclass::after{content:" ·"}
+.who p{display:inline}
+.cap{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:2px 7px;border-radius:999px;
+ background:var(--rare);color:var(--rare-ink);white-space:nowrap}
+.tag{margin-left:auto;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;
+ padding:2px 7px;border-radius:999px;background:var(--soft);color:var(--muted)}
+.vchips{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.vchip{font:inherit;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;cursor:pointer;
+ border:1px solid var(--line);background:var(--card);color:var(--muted)}
+.vchip[aria-pressed="true"]{background:var(--fill);color:#fff;border-color:var(--fill)}
+.ssets{display:flex;flex-wrap:wrap;gap:4px;padding:6px}
+.sset{display:inline-flex;align-items:center;gap:3px;font-size:11px;font-weight:600;padding:1px 6px 1px 1px;border:1px solid var(--line);border-radius:999px;background:var(--card);cursor:help}
+.sset img{image-rendering:pixelated}
+.subway{padding:0 4px 8px}
+.snames{margin:4px 12px 0;font-size:11px;font-weight:600;color:var(--muted)}
+.snames summary{cursor:pointer}
+.snames p{margin:4px 0}
+.subtable{margin:6px 14px;border-collapse:collapse;font-size:12px}
+.subtable th,.subtable td{border-bottom:1px solid var(--line);padding:4px 10px 4px 0;text-align:left;vertical-align:top}
+.subtable th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.pname{margin:0;font-weight:800;font-size:15px}
+.plv{font-weight:700;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.types{margin:3px 0;display:flex;gap:4px;flex-wrap:wrap}
+.type{font-size:10px;font-weight:800;color:#fff;background:var(--t);padding:1px 6px;border-radius:999px;text-shadow:0 1px 0 rgb(0 0 0/.25)}
+.facts{margin:0;font-size:12px;font-weight:600;color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 8px}
+.held{background:var(--rare);color:var(--rare-ink);padding:0 6px;border-radius:999px;font-weight:700}
+.pmoves{list-style:none;margin:0;padding:4px 8px 5px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
+.pmoves li{display:flex;align-items:center;gap:5px;font-size:12px;font-weight:600;padding:1px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pmoves .none{color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--t);flex:0 0 auto}
+a.hack{color:inherit;text-decoration:none}
+.site-links{display:flex;gap:18px;margin-right:auto}
+.site-links a{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px}
+.site-links a:hover,.site-links a[aria-current]{color:var(--ink)}
+.topbar .hack:has(+.site-links){margin-right:8px}
+/* a sideways scrollbar pinned to the window's bottom for the open tab (the tab's own is at its very end) */
+.hscroll{position:fixed;bottom:0;z-index:3;height:16px;overflow-x:auto;overflow-y:hidden;background:var(--bg);
+ border-top:1px solid var(--line);scrollbar-color:#5a6372 var(--bg)}
+.hscroll div{height:1px}
+body.has-hscroll main{scrollbar-width:none}
+body.has-hscroll main::-webkit-scrollbar{display:none}
+</style><style>
+.place-jump-bar:not([hidden]){display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin:8px 0 14px}
+.place-jump-bar label{font-weight:700;color:var(--ink)}
+#place-jump{font:inherit;min-height:44px;max-width:100%;width:24rem;border-radius:8px;padding:5px 10px;color:var(--ink);border:1px solid var(--line);background:var(--card)}
+#place-jump:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wild-search-bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;margin:0 0 12px}
+.wild-search-bar label{font-weight:700;color:var(--ink)}
+#wild-search,#wild-search-clear{font:inherit;min-height:44px;border:1px solid var(--line);border-radius:8px;padding:5px 10px;color:var(--ink);background:var(--card)}
+#wild-search{box-sizing:border-box;width:18rem;max-width:100%}
+#wild-search-clear{cursor:pointer}
+#wild-search-status:not(:empty){flex-basis:100%;font-size:.9rem;color:var(--muted)}
+#wild .wild-unmatched{display:none!important}
+</style><style id="archive-reader-design">
+:root{color-scheme:light;--forest:#333335;--copper:#727274;--rule:#bbbbbd;--serif:Georgia,"Songti SC","Noto Serif CJK SC",SimSun,serif;--sans:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}body{font-family:var(--sans);text-rendering:optimizeLegibility}body>div:first-child[style]{margin:0 auto!important;padding:12px 0!important;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule);gap:10px}body>div:first-child>a{color:var(--forest)!important;line-height:2.4;text-underline-offset:4px}body>div:first-child .shelf{font:600 .65rem/1.5 var(--sans);letter-spacing:.18em;color:#59595b;text-align:right}.catalog-mark{display:flex;align-items:center;gap:12px;margin:0 0 16px;color:#cfcfd1;font:600 .68rem/1.4 var(--sans);letter-spacing:.2em}.catalog-mark::before{content:"";height:1px;width:33px;background:currentColor}::selection{background:#c6c6c8;color:#262628}a,button,input,select,summary{-webkit-tap-highlight-color:#99999b26}:is(button,input,select,summary,a):focus-visible{outline:2px solid #747476!important;outline-offset:1px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;scroll-snap-type:none!important;animation:none!important;transition:none!important}}
+:root{--bg:#efeff1;--card:#fcfcfe;--ink:#323234;--muted:#5f5f61;--line:#c7c7c9;--head:#3a3a3c;--head-ink:#f7f7f9;--bar:#333335;--bar-ink:#3c3c3e;--soft:#e9e9eb;--pic:#ebebed;--accent:#565658;--fill:#434345;--common:#e5e5e7;--common-ink:#4d4d4f;--uncommon:#e6e6e8;--uncommon-ink:#555557;--rare:#dedee0;--rare-ink:#555557;--very-rare:#dadadc;--very-rare-ink:#505052}body{margin:auto;max-width:1512px;padding:0 clamp(14px,3vw,44px) 48px;background:var(--bg);line-height:1.52}body>div:first-child[style]{max-width:none!important}.topbar{position:relative;display:grid;grid-template-columns:1fr auto;align-items:end;gap:0 20px;margin:20px 0 0;padding:clamp(18px,3vw,36px) clamp(18px,3.8vw,48px) 0;color:var(--head-ink);background:linear-gradient(112deg,#323234 0%,#3f3f41 100%);border-top:3px solid #919193;border-bottom:0}.catalog-mark{grid-column:1/-1}.topbar .hack{font:500 clamp(1.7rem,3.7vw,3.45rem)/1.22 var(--serif);letter-spacing:-.035em;color:#f7f7f9;overflow-wrap:anywhere}.site-links{align-self:end;flex-wrap:wrap;gap:2px 14px;margin:0}.site-links a,.site-links a[aria-current]{color:#d5d5d7;font-size:.8rem;line-height:2;text-underline-offset:4px}.site-links a:hover{color:#fff;text-decoration:underline}.tabs{grid-column:1/-1;width:100%;border:0;border-top:1px solid #b4b4b670;border-radius:0;background:transparent;margin-top:22px;padding:0;gap:3px;scrollbar-width:thin;scrollbar-color:#98989a #39393b}.tabs button{box-sizing:border-box;min-height:47px;border-radius:0;padding:10px 12px;color:#eeeef0;opacity:1;font-size:.9rem}.tabs button:hover{background:#49494b}.tabs button[aria-selected="true"]{background:#efeff1;color:#3a3a3c;box-shadow:inset 0 3px #9d9d9f}.translation-credit{font-size:.8rem;color:var(--muted);margin:10px 0 20px}.filters{margin:0 0 14px}.starter-bar,.route,.place,.keyitems,.secret,.trainer,.poke,.venue,.subway,.dextable{border-radius:3px}.starter-bar{padding:5px 8px;gap:5px}.pchip,.schip,.vchip{border-radius:2px}.filters .pchip{min-height:32px;box-sizing:border-box}.route header,.place h2{border-bottom:2px solid #949496}.route header h2,.place h2,.keyitems h2,.legend h2,.secret h2{font-family:var(--serif);font-weight:650}.method h3{letter-spacing:.03em}.dextable>thead th,.dextable th[aria-sort]{color:var(--head-ink)}#wild-search,#wild-search-clear,#place-jump{border-radius:2px}.hscroll{scrollbar-color:#88888a var(--bg)}.route .name{line-height:1.45}.hscroll,main{overscroll-behavior-x:contain}.route,.place{max-width:100%}.dexbar{flex-wrap:wrap}.dexbar input{max-width:100%}.keyitems.levelcaps li{grid-template-columns:minmax(0,1.1fr) auto minmax(0,1fr)}@media(max-width:800px){.topbar{grid-template-columns:minmax(0,1fr);gap:0}.site-links{margin-top:9px}.topbar .hack{font-size:clamp(1.65rem,5.6vw,2.55rem)}.tabs{margin-top:14px}.tabs button{min-height:44px}.party-grid{grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr))}}@media(max-width:540px){.topbar{padding:18px 14px 0}.catalog-mark{font-size:.61rem;margin-bottom:12px}.tabs button{padding:9px 10px}.place-jump-bar select{min-width:0}.wild-search-bar input{flex:1 1 11rem;min-width:0}.place-jump-bar label,.wild-search-bar label{font-size:.9rem}.route,.place{flex-basis:calc(100vw - 30px)}main{gap:12px}.keyitems.levelcaps li{gap:6px}.dextable>tbody>tr>td{padding:3px 4px}.method ol>li .lv{padding:0 6px}.starter-bar{max-width:100%}.shelf{max-width:46%}}</style><style>:root{--gs-paper:#f6f4f0;--gs-ink:#262629;--gs-rule:#d3cdc3;--gs-brass:#baaa91;--gs-cover:linear-gradient(112deg,#242426 5%,#353437 71%,#403d3a)} ::selection{background:#d9cbb7;color:#232326}body>div:first-child .shelf{color:#75644d}.catalog-mark{color:#dfcfb7;letter-spacing:.18em}#top>header,body>header.topbar{background:var(--gs-cover);border-bottom:2px solid var(--gs-brass)}#top>header h1,.topbar .hack{color:#faf6ee}.fold{border-color:var(--gs-rule);border-radius:6px}summary{ text-underline-offset:.25em}.topbar .tabs [aria-selected=true]{box-shadow:inset 0 -2px #cdb998}.topbar .site-links a{ text-underline-offset:.25em}td{font-variant-numeric:tabular-nums}</style><style>html{border-top:52px solid #232325}#site-menu-bar{position:fixed;inset:0 0 auto;height:52px;z-index:2147483646;display:flex;align-items:center;padding:0 12px;box-sizing:border-box;background:#232325;border-bottom:1px solid #4e4943;color:#f4eee4}#site-menu-bar button,#site-menu .dismiss{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:0 12px;background:transparent;color:inherit;border:0;border-radius:5px;cursor:pointer;font:500 15px/1.4 system-ui}#site-menu-bar i{display:inline-block;width:17px;height:10px;border-block:1.5px solid currentColor;position:relative}#site-menu-bar i:after{content:'';position:absolute;top:4px;left:0;right:0;border-top:1.5px solid}#site-menu{position:fixed;inset:0 auto 0 0;margin:0;width:min(328px,89vw);max-width:none;height:100%;height:100dvh;max-height:none;box-sizing:border-box;overflow:auto;overscroll-behavior:contain;padding:18px 20px 32px;border:0;border-right:1px solid #5b5449;background:#29292b;color:#f2eee7;font:15px/1.5 system-ui;text-align:left}#site-menu:not([open]){display:none}#site-menu[open]{animation:drawer-in .18s ease-out}#site-menu::backdrop{background:rgb(12 12 14 / .63)}html:has(#site-menu[open]){overflow:hidden}#site-menu .drawer-heading{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #57534e;padding-bottom:12px}#site-menu .drawer-heading strong{font:600 19px/1.4 system-ui;color:inherit}#site-menu p{margin:18px 9px 5px;color:#c5b59d;font:500 13px/1.5 system-ui}#site-menu a{display:block;box-sizing:border-box;padding:10px 12px;min-height:42px;background:none;color:#f1ede7;border:0;border-radius:5px;text-decoration:none;font:500 15px/1.5 system-ui}#site-menu a:hover,#site-menu a[aria-current],#site-menu .dismiss:hover,#site-menu-bar button:hover{background:#403e3d}#site-menu :focus-visible,#site-menu-bar :focus-visible{outline:2px solid #d6c2a4;outline-offset:-2px}@keyframes drawer-in{from{transform:translateX(-100%)}to{transform:translateX(0)}}@media(prefers-reduced-motion:reduce){#site-menu[open]{animation:none}}@media print{html{border-top:0}#site-menu-bar,#site-menu{display:none!important}}</style><style>#site-menu{padding:0 16px 24px;scroll-padding-top:68px}#site-menu .drawer-heading{position:sticky;top:0;z-index:1;background:#29292b;padding:10px 0 8px}#site-menu .drawer-group{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}#site-menu .drawer-group a{display:flex;align-items:center;min-height:44px;padding:8px 10px;overflow-wrap:anywhere}#site-menu .platforms a{border:1px solid #504d49}#site-menu .people a{display:block;padding:10px 12px;border:1px solid #534e48;margin-top:6px;line-height:1.55;font-size:13px;font-variant-numeric:tabular-nums}#site-menu .people strong{font-size:15px;color:#eee4d5}#site-menu p{margin:14px 0 7px}</style><meta name="description" content="查询野生宝可梦、训练家、对战场馆、重要道具及等级上限。"><meta property="og:type" content="website"><meta property="og:locale" content="zh_CN"><meta property="og:site_name" content="宝可梦改版资料站"><meta property="og:title" content="无限黑2 · 宝可梦改版资料站"><meta property="og:description" content="查询野生宝可梦、训练家、对战场馆、重要道具及等级上限。"><meta name="twitter:card" content="summary"></head><body><div style="max-width:1000px;margin:12px auto;padding:0 12px;font:600 14px/2 system-ui"><a style="display:inline-block;color:#a7cfff;text-decoration:underline" href="index.html?view=index#nds">← 返回资料站 · NDS</a>　<a href="boundless-black-2.html">← 无限黑2 新版资料库</a> <span class="shelf" aria-hidden="true">GAME GUIDES ／ NDS</span></div>
+<header class="topbar"><div class="catalog-mark" aria-hidden="true">FIELD GUIDE ／ 合众地区资料册</div><a class="hack" href="https://magickappy.github.io/boundless-black-2/">Boundless Black2（无限黑2） · 简中攻略</a><nav class="site-links"><a href="https://magickappy.github.io/boundless-black-2/download/">游戏下载 ↗</a><a href="https://magickappy.github.io/boundless-black-2/docs/" aria-current="page">英文原版 ↗</a><a href="https://magickappy.github.io/boundless-black-2/credits/">原作人员 ↗</a></nav>
+<nav class="tabs" role="tablist"><button role="tab" aria-selected="true" aria-controls="wild" data-tab="wild">野生宝可梦<span>161</span></button><button role="tab" aria-selected="false" aria-controls="trainers" data-tab="trainers">训练家<span>771</span></button><button role="tab" aria-selected="false" aria-controls="venues" data-tab="venues">对战场馆<span>7</span></button><button role="tab" aria-selected="false" aria-controls="key-items" data-tab="key-items">重要道具<span>326</span></button><button role="tab" aria-selected="false" aria-controls="tms" data-tab="tms">招式学习器<span>24</span></button><button role="tab" aria-selected="false" aria-controls="level-caps" data-tab="level-caps">等级上限</button><button role="tab" aria-selected="false" aria-controls="legendaries" data-tab="legendaries">传说宝可梦<span>108</span></button><button role="tab" aria-selected="false" aria-controls="warp-ride" data-tab="warp-ride">究极空间骑行<span>120</span></button><button role="tab" aria-selected="false" aria-controls="secrets" data-tab="secrets">隐藏要素<span>5</span></button><button role="tab" aria-selected="false" aria-controls="dex" data-tab="dex">宝可梦图鉴<span>1317</span></button></nav></header><p class="translation-credit">翻译者：NexEdag（柳叶Edag）</p>
+<div class="filters" data-for="wild trainers" hidden><div class="starter-bar" data-for="wild trainers"><span>剧情进度</span><button class="schip pchip" data-phase-pick="pre" aria-pressed="true">通关前</button><button class="schip pchip" data-phase-pick="post" aria-pressed="false">通关后</button><button class="schip pchip" data-phase-pick="johto" aria-pressed="false">城都</button><button class="schip pchip" data-phase-pick="all" aria-pressed="false">全部</button></div><div class="starter-bar" data-for="trainers"><span>初始宝可梦</span><button class="schip pchip" data-starter-pick="0" aria-pressed="true">藤藤蛇</button><button class="schip pchip" data-starter-pick="1" aria-pressed="false">暖暖猪</button><button class="schip pchip" data-starter-pick="2" aria-pressed="false">水水獭</button></div><div class="starter-bar" data-for="trainers"><span>难度</span><button class="schip pchip" data-mode-pick="easy" aria-pressed="false">简单</button><button class="schip pchip" data-mode-pick="normal" aria-pressed="true">普通</button><button class="schip pchip" data-mode-pick="challenge" aria-pressed="false">挑战</button></div></div>
+<div class="wild-search-bar" role="search" aria-label="野生宝可梦搜索" data-for="wild" hidden>
+<label for="wild-search">搜索宝可梦</label><input id="wild-search" type="search" placeholder="例如：伊布（只搜名字）" autocomplete="off" aria-controls="wild"><button id="wild-search-clear" type="button" hidden>清空</button><span id="wild-search-status" role="status"></span>
+</div>
+<div class="place-jump-bar" data-for="wild trainers venues" hidden=""><label for="place-jump">地点跳转</label><select id="place-jump"></select></div><p id="chapter-status" role="status" hidden></p>
+<main id="wild" role="tabpanel"></main>
+<main id="trainers" role="tabpanel" hidden></main>
+<main id="venues" role="tabpanel" hidden></main>
+<main id="key-items" role="tabpanel" hidden></main>
+<main id="tms" role="tabpanel" hidden></main>
+<main id="level-caps" role="tabpanel" hidden></main>
+<main id="legendaries" role="tabpanel" hidden></main>
+<main id="warp-ride" role="tabpanel" hidden></main>
+<main id="secrets" role="tabpanel" hidden></main>
+<main id="dex" role="tabpanel" hidden></main>
+
+<div class="hscroll" hidden aria-hidden="true"><div></div></div>
+<script>
+const tabs=[...document.querySelectorAll('[data-tab]')];
+function show(id,quiet){tabs.forEach(b=>{const on=b.dataset.tab===id;b.setAttribute('aria-selected',on);
+ document.getElementById(b.dataset.tab).hidden=!on});
+ document.querySelectorAll('[data-for]').forEach(x=>x.hidden=!x.dataset.for.split(' ').includes(id));if(!quiet){try{history.replaceState(null,'','#'+id)}catch(e){location.hash=id}}}
+
+// Capture non-bubbling errors on every image, including later chapter renders.
+// Only rewrite a matching HTTPS URL once; a broken local file cannot loop.
+document.addEventListener('error',({target:img})=>{
+  if(!(img instanceof HTMLImageElement))return;
+  const base='https://magickappy.github.io/boundless-black-2/docs/img/';
+  const url=img.getAttribute('src')||'', name=url.slice(base.length);
+  if(url.startsWith(base)&&/^[a-f0-9]{16}[.]png$/.test(name))img.src='bb-legacy-images/'+name;
+},true);
+const chunks=new Map(),initializers=new Map(),mounted=new Set();
+let epoch=0,openDex;
+function load(id){if(!chunks.has(id))chunks.set(id,new Promise((resolve,reject)=>{
+  const s=document.createElement('script');s.src='bb-old-parts/'+id+'.js';
+  s.onload=()=>{s.remove();resolve()};s.onerror=()=>{s.remove();chunks.delete(id);reject(Error(id))};document.head.append(s)
+}));return chunks.get(id)}
+async function route(hash,write=false){
+  const ticket=++epoch, place=/^place-(wild|trainers|venues)-\d+$/.exec(hash), mon=/^dex\/([0-9-]+)$/.exec(hash);
+  const id=place?place[1]:mon?'dex':tabs.some(b=>b.dataset.tab===hash)?hash:'wild';
+  show(id,true);if(write)history.replaceState(null,'','#'+id);
+  const main=document.getElementById(id),note=document.getElementById('chapter-status');
+  note.hidden=mounted.has(id);note.textContent='正在载入章节…';
+  try{if(!mounted.has(id)){
+    await Promise.all((id==='dex'?['dex','dex-data']:[id]).map(load));if(epoch!==ticket)return;
+    initializers.get(id)();initializers.delete(id);mounted.add(id);
+    for(const [key,fn] of [['starter',starter],['phase',phase],['mode',mode],['season',season]]){
+      const b=document.querySelector('[data-'+key+'-pick][aria-pressed="true"]');if(b)fn(b.getAttribute('data-'+key+'-pick'),main)
+    }
+    dispatchEvent(new CustomEvent('chapterready',{detail:main}));
+  }
+  note.hidden=true;
+  try{main.scrollLeft=+localStorage.getItem('scroll:'+id)||0}catch(e){}
+  if(mon&&openDex)openDex(mon[1],true);
+  if(place){const c=document.getElementById(hash);if(c){if(c.hidden)phase('all');c.style.scrollMarginTop=((document.querySelector('.topbar')?.offsetHeight||0)+8)+'px';c.scrollIntoView({block:'start',inline:'start'})}}
+  dispatchEvent(new Event('resize'));
+  }catch(e){if(epoch===ticket){note.hidden=false;note.textContent='章节未能载入，请再次点击标签重试。';console.error(e)}}
+}
+tabs.forEach(b=>b.addEventListener('click',()=>route(b.dataset.tab,true)));
+addEventListener('hashchange',()=>route(location.hash.slice(1)));
+function starter(k,scope=document){document.querySelectorAll('[data-starter-pick]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.starterPick===k));
+ scope.querySelectorAll('.trainer[data-by-starter] [data-v]').forEach(x=>x.hidden=x.dataset.v!==k);
+ try{localStorage.setItem('starter',k)}catch(e){}}
+document.addEventListener('click',e=>{const s=e.target.closest('[data-starter-pick]');if(s)return starter(s.dataset.starterPick);
+ const c=e.target.closest('[data-pick]');if(!c)return;const a=c.closest('.trainer');
+ a.querySelectorAll('[data-pick]').forEach(x=>x.setAttribute('aria-pressed',x===c));
+ a.querySelectorAll('[data-v]').forEach(x=>x.hidden=x.dataset.v!==c.dataset.pick)});
+try{const k=localStorage.getItem('starter');if(k&&document.querySelector(`[data-starter-pick="${k}"]`))starter(k)}catch(e){}
+function phase(k,scope=document){document.querySelectorAll('[data-phase-pick]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.phasePick===k));
+ scope.querySelectorAll('[data-phase]').forEach(x=>x.hidden=k!=='all'&&!x.dataset.phase.split(' ').includes(k));
+ if(k!=='all')scope.querySelectorAll('.trainer[data-phase="pre post"]').forEach(a=>{   /* a rematch card: that half's team */
+  const b=a.querySelector(k==='post'?'[data-pick][data-late]':'[data-pick]:not([data-late])');if(b)b.click()});
+ try{localStorage.setItem('phase',k)}catch(e){}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-phase-pick]');if(!b)return;phase(b.dataset.phasePick);
+ scrollTo(0,0);['wild','trainers'].forEach(id=>{const m=document.getElementById(id);if(m)m.scrollLeft=0})});   /* a new list: from its start */
+{let k='pre';try{k=localStorage.getItem('phase')||k}catch(e){}if(document.querySelector(`[data-phase-pick="${k}"]`))phase(k)}
+function mode(k,scope=document){document.querySelectorAll('[data-mode-pick]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.modePick===k));
+ scope.querySelectorAll('.plv[data-dl]').forEach(x=>{const lv=+x.dataset.lv,d=+x.dataset.dl;   /* the zone's levels off or on */
+  x.textContent='等级 '+(k==='easy'?Math.max(1,lv-d):k==='challenge'?lv+d:lv)});
+ const want=k==='challenge'?'challenge':'normal';   /* Easy fights the usual trainer, as Normal */
+ scope.querySelectorAll(`.vchip[data-mode="${want}"]`).forEach(b=>{if(b.getAttribute('aria-pressed')!=='true')b.click()});
+ try{localStorage.setItem('mode',k)}catch(e){}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-mode-pick]');if(b)mode(b.dataset.modePick)});
+try{const k=localStorage.getItem('mode');if(k&&document.querySelector(`[data-mode-pick="${k}"]`))mode(k)}catch(e){}
+function season(k,scope=document){document.querySelectorAll('[data-season-pick]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.seasonPick===k));
+ scope.querySelectorAll('[data-seasons]').forEach(x=>x.hidden=!x.dataset.seasons.split(' ').includes(k));
+ try{localStorage.setItem('season',k)}catch(e){}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-season-pick]');if(b)season(b.dataset.seasonPick)});
+try{const k=localStorage.getItem('season');if(k&&document.querySelector(`[data-season-pick="${k}"]`))season(k)}catch(e){}
+document.querySelectorAll('main').forEach(m=>{const key='scroll:'+m.id;    /* each tab keeps its sideways scroll over reloads */
+ try{const x=+localStorage.getItem(key);if(x)requestAnimationFrame(()=>{m.scrollLeft=x})}catch(e){}
+ let t;m.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{try{localStorage.setItem(key,m.scrollLeft)}catch(e){}},150)})});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-tier-pick]');if(!b)return;const k=b.dataset.tierPick,v=b.closest('.venue');
+ v.querySelectorAll('[data-tier-pick]').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ v.querySelectorAll('.trainer[data-tiers]').forEach(a=>{a.querySelectorAll('[data-pick]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.pick===k));
+  a.querySelectorAll('[data-v]').forEach(x=>x.hidden=x.dataset.v!==k)});
+ v.querySelectorAll('[data-tier-only]').forEach(a=>a.hidden=a.dataset.tierOnly!==k)});
+{const bar=document.querySelector('.hscroll'),inner=bar.firstElementChild,fine=matchMedia('(pointer:fine)');
+ let main=null,idle;
+ const near=(a,b)=>Math.abs(a-b)<1;   /* each side follows the other unless they already agree */
+ function fit(){   /* the bar over the open tab: as wide as it, scrolling as far */
+  main=[...document.querySelectorAll('main')].find(m=>!m.hidden)||null;
+  const on=!!main&&fine.matches&&main.scrollWidth>main.clientWidth+1;
+  bar.hidden=!on;document.body.classList.toggle('has-hscroll',on);if(!on)return;
+  const r=main.getBoundingClientRect();bar.style.left=r.left+'px';bar.style.width=main.clientWidth+'px';
+  inner.style.width=main.scrollWidth+'px';if(!near(bar.scrollLeft,main.scrollLeft))bar.scrollLeft=main.scrollLeft}
+ bar.addEventListener('scroll',()=>{if(!main||near(bar.scrollLeft,main.scrollLeft))return;
+  main.style.scrollSnapType='none';main.scrollLeft=bar.scrollLeft;   /* no snapping while the bar is dragged */
+  clearTimeout(idle);idle=setTimeout(()=>{main.style.scrollSnapType=''},200)});
+ document.querySelectorAll('main').forEach(m=>{m.addEventListener('scroll',()=>{if(m===main&&!near(bar.scrollLeft,m.scrollLeft))bar.scrollLeft=m.scrollLeft});
+  const ro=new ResizeObserver(()=>requestAnimationFrame(fit));addEventListener('chapterready',e=>{if(e.detail===m)[...m.children].forEach(c=>ro.observe(c))})});
+ addEventListener('resize',fit);fine.addEventListener('change',fit);
+ document.addEventListener('click',()=>requestAnimationFrame(fit));   /* a tab, story, season or starter pick */
+ requestAnimationFrame(fit)}
+</script>
+<script>
+(()=>{
+ const select=document.getElementById('place-jump'), bar=select.parentElement;
+ const lists=bar.dataset.for.split(' ').map(id=>document.getElementById(id));
+ const label=c=>c.querySelector('h2').textContent.trim();
+ const visible=c=>!c.hidden&&!c.classList.contains('wild-unmatched');
+ function refresh(){
+   const main=lists.find(m=>!m.hidden);bar.hidden=!main;
+   if(!main){select.replaceChildren();return}
+   const cards=Array.from(main.children).filter(c=>c.matches('section')&&visible(c));
+   select.setAttribute('aria-controls',main.id);
+   const frag=document.createDocumentFragment(), seen=new Map(), counts=new Map();
+   for(const c of cards){const s=label(c);counts.set(s,(counts.get(s)||0)+1)}
+   frag.append(new Option(cards.length?'选择地点（'+cards.length+' 处）':'暂无可跳转的地点',''));
+   for(const c of cards){const s=label(c), i=(seen.get(s)||0)+1;seen.set(s,i);
+     frag.append(new Option(counts.get(s)>1?s+'（'+i+'/'+counts.get(s)+'）':s,c.id))}
+   select.replaceChildren(frag);select.disabled=!cards.length;
+ }
+ select.addEventListener('change',()=>{
+   const c=document.getElementById(select.value);if(!c||!visible(c)||c.parentElement.hidden)return;
+   const sticky=document.querySelector('.topbar');
+   c.style.scrollMarginTop=((sticky?.offsetHeight||0)+8)+'px';
+   c.scrollIntoView({block:'start',inline:'start',behavior:'instant'});
+   select.value=''; // permit a repeat jump after manual scrolling
+ });
+ const observer=new MutationObserver(refresh);
+ for(const m of lists){observer.observe(m,{attributes:true,attributeFilter:['hidden']});
+  }
+  addEventListener('chapterready',({detail:m})=>{if(!lists.includes(m))return;
+    for(const c of m.children)observer.observe(c,{attributes:true,attributeFilter:m.id==='wild'?['hidden','class']:['hidden']});refresh()});
+ refresh();
+})();</script>
+<script>route(location.hash.slice(1));</script><div id="site-menu-bar"><button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="site-menu"><i aria-hidden="true"></i>菜单</button></div><dialog id="site-menu" aria-labelledby="site-menu-title"><div class="drawer-heading"><strong id="site-menu-title">资料站导航</strong><button type="button" class="dismiss" autofocus>关闭</button></div><a href="guide-map.html?view=guide-map">全站地图</a><p>平台目录</p><div class="drawer-group platforms"><a href="index.html?view=index#all">全部游戏</a><a href="index.html?view=index#gba">GBA</a><a href="index.html?view=index#nds">NDS</a><a href="index.html?view=index#ess">ESS</a></div><p>游戏资料</p><div class="drawer-group"><a href="radical-red.html?view=radical-red">激进红</a><a href="azoth.html?view=azoth">水银</a><a href="team-rocket.html?view=team-rocket">西班牙火箭队</a><a href="glazed.html?view=glazed">釉色</a><a href="sunflower.html?view=sunflower">向日葵</a><a href="soulgold.html?view=soulgold">魂金</a><a href="boundless-black-2.html?view=boundless-black-2" aria-current="page">无限黑2</a><a href="white-2-enhanced.html?view=white-2-enhanced">白2增强版</a><a href="rejuvenation.html?view=rejuvenation">复兴</a><a href="infinite-fusion.html?view=infinite-fusion">无限融合</a></div><p>联系我们</p><div class="people"><a href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=2505492381&amp;card_type=person&amp;source=qrcode" aria-label="添加NexEdag（柳叶Edag）为 QQ 好友，号码 2505492381"><strong>NexEdag（柳叶Edag）</strong><br>添加好友 · QQ 2505492381</a><a href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=1703479963&amp;card_type=person&amp;source=qrcode" aria-label="添加星璇alone为 QQ 好友，号码 1703479963"><strong>星璇alone</strong><br>添加好友 · QQ 1703479963</a></div></dialog><script>(()=>{const bar=document.getElementById('site-menu-bar'),button=bar.querySelector('button'),menu=document.getElementById('site-menu');button.onclick=()=>{menu.showModal();button.setAttribute('aria-expanded','true')};menu.querySelector('.dismiss').onclick=()=>menu.close();menu.addEventListener('click',e=>{const box=menu.getBoundingClientRect();if(e.target.closest('a')||e.clientX>box.right||e.clientX<box.left)menu.close()});menu.addEventListener('close',()=>{button.setAttribute('aria-expanded','false');button.focus({preventScroll:true})});window.addEventListener('pageshow',()=>{if(menu.open)menu.close()})})();</script></body></html>

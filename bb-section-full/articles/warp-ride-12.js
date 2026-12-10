@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-12",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/f720d08d8755dc54.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Brambleghast"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/brambleghast/"}]}]}]}});

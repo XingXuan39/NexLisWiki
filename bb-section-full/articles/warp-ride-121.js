@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-121",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/cfd0f490f3f0788a.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Yanmega"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/yanmega/"}]}]}]}});

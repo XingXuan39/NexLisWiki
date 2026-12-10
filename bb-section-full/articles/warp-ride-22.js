@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-22",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/0ec600073d0646dd.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Coalossal"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/coalossal/"}]}]}]}});

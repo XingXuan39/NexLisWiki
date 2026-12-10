@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-99",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/60be82ded294659d.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Shiftry"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/shiftry/"}]}]}]}});

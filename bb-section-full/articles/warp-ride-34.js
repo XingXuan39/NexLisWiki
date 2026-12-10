@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-34",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/cfaaa838260850a4.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Ferrothorn"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/ferrothorn/"}]}]}]}});

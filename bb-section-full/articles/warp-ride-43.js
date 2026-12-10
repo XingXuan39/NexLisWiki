@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-43",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/b9094fdeac467bfd.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Gliscor"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/gliscor/"}]}]}]}});

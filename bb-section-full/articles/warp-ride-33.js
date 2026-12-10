@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-33",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/e4b64796352d4280.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Excadrill"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/excadrill/"}]}]}]}});

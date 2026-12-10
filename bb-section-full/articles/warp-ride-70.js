@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-70",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/b8484d1bcc910e57.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Machamp"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/machamp/"}]}]}]}});

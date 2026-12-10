@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-108",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/10d69c971b7ba75f.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Toucannon"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/toucannon/"}]}]}]}});

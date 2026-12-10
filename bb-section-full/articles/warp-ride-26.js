@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-26",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/0917bec4d71a7c8a.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Corviknight"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/corviknight/"}]}]}]}});

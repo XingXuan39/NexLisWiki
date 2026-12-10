@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-60",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/c9ad0eb9cbece680.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Klinklang"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/klinklang/"}]}]}]}});

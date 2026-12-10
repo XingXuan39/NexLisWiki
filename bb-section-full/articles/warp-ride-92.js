@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-92",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/255e1f6507c44209.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Sableye"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/sableye/"}]}]}]}});

@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-114",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/afb2af63a272d1e3.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Tyranitar"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/tyranitar/"}]}]}]}});

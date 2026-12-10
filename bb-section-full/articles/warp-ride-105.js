@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-105",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/5e0f70981010fbc1.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Tangrowth"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/tangrowth/"}]}]}]}});

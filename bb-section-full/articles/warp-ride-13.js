@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-13",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/0ce1a52ad96d0eb8.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Breloom"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/breloom/"}]}]}]}});

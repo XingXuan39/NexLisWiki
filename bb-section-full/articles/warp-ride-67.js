@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-67",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/fb790eb4fe47dff4.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Lucario"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/lucario/"}]}]}]}});

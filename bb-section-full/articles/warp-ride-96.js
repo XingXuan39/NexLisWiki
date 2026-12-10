@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-96",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/74d42a97655d30c0.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Scizor"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/scizor/"}]}]}]}});

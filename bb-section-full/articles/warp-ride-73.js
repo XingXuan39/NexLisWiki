@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-73",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/07eb8d7603ff6d9f.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Magnezone"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/magnezone/"}]}]}]}});

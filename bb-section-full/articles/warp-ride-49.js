@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-49",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/3771cfc2784f6db1.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Heliolisk"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/heliolisk/"}]}]}]}});

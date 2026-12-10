@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-63",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/2de5beecd351101b.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Lanturn"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/lanturn/"}]}]}]}});

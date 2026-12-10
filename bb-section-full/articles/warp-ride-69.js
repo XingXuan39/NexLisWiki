@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-69",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/d736480bb72554ba.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Lurantis"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/lurantis/"}]}]}]}});

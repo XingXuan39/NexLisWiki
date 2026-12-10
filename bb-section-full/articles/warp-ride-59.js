@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-59",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/3e8e9344f0d64046.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Kleavor"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/kleavor/"}]}]}]}});

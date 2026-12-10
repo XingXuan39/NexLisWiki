@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-50",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/239eea37c7da84cf.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Heracross"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/heracross/"}]}]}]}});

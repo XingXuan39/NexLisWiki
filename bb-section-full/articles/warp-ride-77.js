@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-77",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/28fb0dd1d5f77565.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Mudsdale"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/mudsdale/"}]}]}]}});

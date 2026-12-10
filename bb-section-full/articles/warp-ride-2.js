@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-2",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/544edbb6190c7bb2.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Aegislash"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/aegislash/"}]}]}]}});

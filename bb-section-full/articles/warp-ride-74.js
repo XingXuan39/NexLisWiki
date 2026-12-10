@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-74",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/9b54de73077e845a.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Maractus"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/maractus/"}]}]}]}});

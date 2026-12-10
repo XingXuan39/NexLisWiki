@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-80",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/b08c797054748a62.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Oranguru"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/oranguru/"}]}]}]}});

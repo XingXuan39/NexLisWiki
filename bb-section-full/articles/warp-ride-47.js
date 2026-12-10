@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-47",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/80273ecd38349d0f.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Hawlucha"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/hawlucha/"}]}]}]}});

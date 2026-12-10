@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-82",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/73cfe539cbe0dec7.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Palossand"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/palossand/"}]}]}]}});

@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-101",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/81c9043e3938c5bb.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Sirfetch’d"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/sirfetchd/"}]}]}]}});

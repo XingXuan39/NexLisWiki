@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-31",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/515f525801bfb46f.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Dugtrio"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/dugtrio/"}]}]}]}});

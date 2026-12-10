@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-56",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/483753f8d3eb2298.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Kingambit"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/kingambit/"}]}]}]}});

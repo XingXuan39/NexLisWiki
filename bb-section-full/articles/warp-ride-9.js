@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-9",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/39fe626609831817.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Armarouge"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/armarouge/"}]}]}]}});

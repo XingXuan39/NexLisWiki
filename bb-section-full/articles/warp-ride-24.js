@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-24",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/2209fda64b5edd8b.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Conkeldurr"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/conkeldurr/"}]}]}]}});

@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-91",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/05748294f862d03d.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Rhyperior"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/rhyperior/"}]}]}]}});

@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-42",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/64a3fe14ffb478fb.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Glimmora"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/glimmora/"}]}]}]}});

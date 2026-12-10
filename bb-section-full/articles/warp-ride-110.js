@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-110",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/1897c90e69bcf6bd.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Tropius"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/tropius/"}]}]}]}});

@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-39",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/0f46942ca184634c.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Garganacl"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/garganacl/"}]}]}]}});

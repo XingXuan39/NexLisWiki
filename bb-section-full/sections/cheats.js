@@ -1,0 +1,1 @@
+window.bbFullPut("sections/cheats",[{"article":"articles/cheats-1"}]);

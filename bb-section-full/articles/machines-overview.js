@@ -1,0 +1,1 @@
+window.bbFullPut("articles/machines-overview",{"document":{"tag":"div","body":[{"tag":"div","body":[{"tag":"p","body":["126 machines"]},{"tag":"h1","body":["TMs & HMs"]},{"tag":"p","body":["Browse the machines in order, check their pickup instructions and see compatible Pokemon."]}]},{"tag":"div","body":[{"tag":"img","src":"/wiki-art/9b8de4e806a74ee8.png","alt":"原站插图"}]}]}});

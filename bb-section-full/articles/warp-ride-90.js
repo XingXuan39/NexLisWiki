@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-90",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/7caa4a81a8bf0b08.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Revavroom"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/revavroom/"}]}]}]}});

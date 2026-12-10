@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-38",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/090c6322afcfa22a.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Garchomp"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/garchomp/"}]}]}]}});

@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-97",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/6ad01ce07c106849.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Scolipede"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/scolipede/"}]}]}]}});

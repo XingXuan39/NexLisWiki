@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-83",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/b971f8e2a9d3ad9a.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Pangoro"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/pangoro/"}]}]}]}});

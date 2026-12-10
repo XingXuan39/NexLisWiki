@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-106",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/ce39eac66bacd889.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Toedscruel"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/toedscruel/"}]}]}]}});

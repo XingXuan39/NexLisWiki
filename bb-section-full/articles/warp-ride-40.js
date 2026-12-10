@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-40",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/2e651256b9e16a65.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Gholdengo"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/gholdengo/"}]}]}]}});

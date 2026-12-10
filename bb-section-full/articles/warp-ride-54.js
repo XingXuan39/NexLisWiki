@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-54",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/ae75fb56843eed79.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Jellicent"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/jellicent/"}]}]}]}});

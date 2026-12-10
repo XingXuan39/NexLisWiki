@@ -1,0 +1,1 @@
+fusionEnglish("975","<p data-block=\"1\">__DISAMBIG__ Did you mean:</p><ul><li><a href=\"#fusion-1689\">Route 10 (Before Rock Tunnel)</a></li><li><a href=\"#fusion-1688\">Route 10 (After Rock Tunnel)</a></li></ul><p data-block=\"2\"><a href=\"https://infinitefusion.fandom.com/wiki/Category:Disambiguations\">Category:Disambiguations</a></p>");

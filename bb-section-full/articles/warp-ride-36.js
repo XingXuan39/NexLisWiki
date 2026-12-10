@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-36",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/5afda2e4b3c57992.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Gallade"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/gallade/"}]}]}]}});

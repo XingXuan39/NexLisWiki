@@ -1,0 +1,162 @@
+{
+  "source": "https://pokemonboundlessblack2.com",
+  "counts": {
+    "abilities": {
+      "local": 326,
+      "matched": 326,
+      "overview": 0,
+      "unmatched": 0
+    },
+    "changelog": {
+      "local": 1,
+      "matched": 1,
+      "overview": 0,
+      "unmatched": 0
+    },
+    "cheats": {
+      "local": 1,
+      "matched": 1,
+      "overview": 0,
+      "unmatched": 0
+    },
+    "encounters": {
+      "local": 5165,
+      "matched": 5164,
+      "overview": 1,
+      "unmatched": 0
+    },
+    "events": {
+      "local": 114,
+      "matched": 113,
+      "overview": 1,
+      "unmatched": 0
+    },
+    "evolutions": {
+      "local": 515,
+      "matched": 514,
+      "overview": 1,
+      "unmatched": 0
+    },
+    "facilities": {
+      "local": 505,
+      "matched": 504,
+      "overview": 1,
+      "unmatched": 0
+    },
+    "guides": {
+      "local": 5,
+      "matched": 5,
+      "overview": 0,
+      "unmatched": 0
+    },
+    "items": {
+      "local": 878,
+      "matched": 878,
+      "overview": 0,
+      "unmatched": 0
+    },
+    "legendaries": {
+      "local": 109,
+      "matched": 108,
+      "overview": 1,
+      "unmatched": 0
+    },
+    "level-caps": {
+      "local": 1,
+      "matched": 1,
+      "overview": 0,
+      "unmatched": 0
+    },
+    "locations": {
+      "local": 199,
+      "matched": 199,
+      "overview": 0,
+      "unmatched": 0
+    },
+    "machines": {
+      "local": 127,
+      "matched": 126,
+      "overview": 1,
+      "unmatched": 0
+    },
+    "mega-stones": {
+      "local": 125,
+      "matched": 125,
+      "overview": 0,
+      "unmatched": 0
+    },
+    "moves": {
+      "local": 672,
+      "matched": 672,
+      "overview": 0,
+      "unmatched": 0
+    },
+    "secrets": {
+      "local": 6,
+      "matched": 6,
+      "overview": 0,
+      "unmatched": 0
+    },
+    "trainers": {
+      "local": 772,
+      "matched": 771,
+      "overview": 1,
+      "unmatched": 0
+    },
+    "transformations": {
+      "local": 136,
+      "matched": 135,
+      "overview": 1,
+      "unmatched": 0
+    },
+    "warp-ride": {
+      "local": 126,
+      "matched": 126,
+      "overview": 0,
+      "unmatched": 0
+    }
+  },
+  "unmatched": {
+    "abilities": [],
+    "changelog": [],
+    "cheats": [],
+    "encounters": [],
+    "events": [],
+    "evolutions": [],
+    "facilities": [],
+    "guides": [],
+    "items": [],
+    "legendaries": [],
+    "level-caps": [],
+    "locations": [],
+    "machines": [],
+    "mega-stones": [],
+    "moves": [],
+    "secrets": [],
+    "trainers": [],
+    "transformations": [],
+    "warp-ride": []
+  },
+  "officialRecords": {
+    "abilities": 326,
+    "events": 113,
+    "evolutions": 514,
+    "facilities": 504,
+    "items": 878,
+    "legendaries": 108,
+    "locations": 199,
+    "machines": 126,
+    "moves": 672,
+    "trainers": 771,
+    "transformations": 135
+  },
+  "excluded": [
+    "pokedex: separate project",
+    "archive: old Chinese guide retains original local reader"
+  ],
+  "media": {
+    "total": 3420,
+    "offline": 3420,
+    "unavailable": []
+  }
+}

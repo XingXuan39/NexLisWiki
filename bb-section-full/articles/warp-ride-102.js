@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-102",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/943f5ef6d08f2a7b.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Skarmory"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/skarmory/"}]}]}]}});

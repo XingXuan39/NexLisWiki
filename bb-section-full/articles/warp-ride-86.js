@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-86",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/9e2b31db4f413204.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Pinsir"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/pinsir/"}]}]}]}});

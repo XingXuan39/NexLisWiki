@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-53",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/e599d4620d5bccc4.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Hydrapple"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/hydrapple/"}]}]}]}});

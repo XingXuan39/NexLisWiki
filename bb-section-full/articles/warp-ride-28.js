@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-28",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/b6e5b4160ca4c531.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Cursola"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/cursola/"}]}]}]}});

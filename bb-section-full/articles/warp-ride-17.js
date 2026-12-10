@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-17",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/4839de2318aab492.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Camerupt"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/camerupt/"}]}]}]}});

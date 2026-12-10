@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-3",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/f4cf71b3d2fc7af6.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Aggron"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/aggron/"}]}]}]}});

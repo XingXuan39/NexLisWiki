@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-58",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/09feca4353ec2282.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Klawf"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/klawf/"}]}]}]}});

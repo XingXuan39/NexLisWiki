@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-6",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/e6fd2cd4aa3ae976.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Arbok"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/arbok/"}]}]}]}});

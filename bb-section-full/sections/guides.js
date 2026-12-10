@@ -1,0 +1,1 @@
+window.bbFullPut("sections/guides",[{"article":"articles/field-tools-122"},{"article":"articles/field-tools-123"},{"article":"articles/party-training-124"},{"article":"articles/battle-rules-125"},{"article":"articles/guides-126"}]);

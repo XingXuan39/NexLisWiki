@@ -1,0 +1,1 @@
+window.bbFullPut("articles/warp-ride-57",{"document":{"tag":"li","body":[{"tag":"div","body":[{"tag":"img","src":"/wiki-art/d5cc0d351dcaeb94.png","alt":"原站插图"},{"tag":"div","body":[{"tag":"a","body":["Kingdra"],"href":"https://pokemonboundlessblack2.com/wiki/pokedex/kingdra/"}]}]}]}});
